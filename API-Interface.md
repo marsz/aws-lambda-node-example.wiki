@@ -12,5 +12,5 @@ https://t291f98bt1.execute-api.ap-northeast-1.amazonaws.com/api
 
 |Method|Path|URL parameters|Body(example)| Response Body(example) |
 |----|----|----|----|----|
-|POST|/accounts| | { account_name: '12341234' }| { auth_code: 'abcd1234' }|
-|POST|/accounts/validate| | { account_name: '12341234', auth_code: 'abcd1234' }| { status: 'authorized' }|
+|POST|/accounts| | { account_name: 'aloha' }| { auth_code: 'abcd1234' }|
+|POST|/accounts/validate| | { account_name: 'aloha', auth_code: 'abcd1234' }| { account_name: 'aloha', status: 'authorized' }|
